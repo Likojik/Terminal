@@ -1,0 +1,91 @@
+body{
+    background-color: rgb(19, 19, 19);
+    background-image: url(/public/217da299cc918fad9b76eb99e4bb75b3.gif);
+}
+h1, h2, h3, h4, h5, h6{
+    font-family: Arial, Helvetica, sans-serif;
+    color: green;
+}
+p{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 115%;
+    font-size: 25px;
+    color: green;
+}
+text{
+    color: green;
+}
+.inputheck{
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    background-color: black;
+    color: green;
+    height: 25px;
+    text-transform: lowercase;
+    font-size: 25px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin: 15px;
+    text-decoration: none;
+    width: 96%;
+    outline: none;
+}
+.mainmenu{
+    border: 5px solid green;
+    width: 1000px;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 100px;
+    background-color: black;
+    border-radius: 20px;
+    border-style: ridge;
+}
+.Terminal{
+    text-align: center;
+    margin-top: 70px;
+    font-size: 60px;
+    color: rgb(0, 94, 0);
+    animation-name: TerminalAnim;
+    animation-play-state: running;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+.textComm{
+    margin-left: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.textComm2{
+    margin-left: 20px;
+    margin-right: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    outline: none;
+    text-decoration: none;
+    color: green;
+    animation-name: TerminalAnim;
+    animation-play-state: running;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+.niz{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 3px solid green;
+    margin: 5px;
+    border-radius: 15px;
+    height: 50px;
+    background-color: rgb(7, 7, 7);
+    border-style: outset;
+}
+@keyframes TerminalAnim {
+    0%{
+        color: rgb(0, 94, 0);
+    }
+    50%{
+        color: rgb(0, 180, 0);
+    }
+    100%{
+        color: rgb(0, 94, 0);
+    }
+}
